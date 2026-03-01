@@ -1,0 +1,14 @@
+# Content Ideas
+
+Drop anything here. No filtering. Raw ideas only.
+
+---
+
+- "You won't be replaced by AI — you'll be replaced by someone who uses it"
+- Claude Code walkthrough: first 5 minutes
+- "Stop using ChatGPT like Google" — what most people get wrong
+- Reel: someone getting their first Claude win live
+- Carousel: common AI mistakes by job type
+- "3 prompts that actually work" (not the clickbait ones)
+- What Claude Code actually is (for people who've never seen a terminal)
+- "Give it context" — the one skill that changes everything

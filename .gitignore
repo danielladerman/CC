@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (for website/)
+node_modules/
+dist/
+
+# Assets (large files — track selectively)
+content/assets/*.mp4
+content/assets/*.mov

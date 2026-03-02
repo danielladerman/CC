@@ -12,7 +12,7 @@ Drop anything here. No filtering. Raw ideas only.
 - "3 prompts that actually work" (not the clickbait ones)
 - What Claude Code actually is (for people who've never seen a terminal)
 - "Give it context" — the one skill that changes everything
-- Reel: How to build a branded website that doesn't feel like AI slop (the process/framework)
+- [x] Reel: How to build a branded website that doesn't feel like AI slop (the process/framework) → guide + script written
 - Reel: How I built the 3D sphere and embedded it on a website (behind the scenes)
 - Reel/Series: What is Claude vs Claude as a coworker vs Claude Code — the differences
 - Deep dives on each Claude product + their use cases (follow-up posts)

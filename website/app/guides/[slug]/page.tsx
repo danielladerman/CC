@@ -74,7 +74,7 @@ export default async function GuidePage({ params }: PageProps) {
           </ul>
         </div>
 
-        <article className="[&_h2]:font-display [&_h2]:text-[1.3rem] [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:mt-12 [&_h2]:mb-4 [&_p]:text-[0.92rem] [&_p]:leading-relaxed [&_p]:text-brand-gray-600 [&_p]:mb-4 [&_code]:bg-brand-gray-50 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-[0.85rem] [&_pre]:bg-brand-gray-50 [&_pre]:p-4 [&_pre]:rounded-[12px] [&_pre]:overflow-x-auto [&_pre]:mb-6 [&_blockquote]:border-l-2 [&_blockquote]:border-accent [&_blockquote]:pl-4 [&_blockquote]:text-brand-gray-600 [&_blockquote]:italic [&_ul]:space-y-1 [&_ul]:mb-4 [&_li]:text-[0.92rem] [&_li]:text-brand-gray-600">
+        <article className="[&_h2]:font-display [&_h2]:text-[1.3rem] [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:mt-12 [&_h2]:mb-4 [&_p]:text-[0.92rem] [&_p]:leading-relaxed [&_p]:text-brand-gray-600 [&_p]:mb-4 [&_code]:bg-brand-gray-50 [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-[0.85rem] [&_pre]:bg-brand-gray-50 [&_pre]:p-4 [&_pre]:rounded-[12px] [&_pre]:overflow-x-auto [&_pre]:mb-6 [&_blockquote]:border-l-2 [&_blockquote]:border-accent [&_blockquote]:pl-4 [&_blockquote]:text-brand-gray-600 [&_blockquote]:italic [&_ul]:space-y-1 [&_ul]:mb-4 [&_li]:text-[0.92rem] [&_li]:text-brand-gray-600 [&_a]:text-[#1e40af] [&_a]:font-semibold [&_a]:underline [&_a]:underline-offset-2 [&_a]:decoration-[#1e40af]/30 hover:[&_a]:decoration-[#1e40af] [&_a]:transition-colors">
           <MDXRemote source={articleContent} />
         </article>
 
